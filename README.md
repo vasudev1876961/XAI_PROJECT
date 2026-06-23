@@ -93,7 +93,7 @@ powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
 ### 2. Clone and Install
 
 ```bash
-git clone https://github.com/ad23b1012/XAI.git
+git clone https://github.com/vasudev1876961/XAI_PROJECT.git
 cd XAI
 uv sync
 ```
